@@ -1,9 +1,7 @@
 "use client";
 
 import ScrollReveal from "./ScrollReveal";
-import {
-  FaWordpress,
-} from "react-icons/fa";
+// icons
 import {
   FiLayout, FiTool, FiServer, FiCode, FiSearch, FiFileText, FiLink, FiCpu,
 } from "react-icons/fi";
