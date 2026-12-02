@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const stats = [
   { value: "9", label: "clear steps" },
   { value: "4", label: "phases" },
-  { value: "7", label: "days to launch" },
+  { value: "4", label: "days to launch" },
   { value: "1", label: "point of contact" },
 ];
 
@@ -63,7 +63,7 @@ export default function ProcessPage() {
           <h1 className="animate-fade-in-up animation-delay-100 text-4xl font-extrabold leading-[1.1] text-[hsl(0,0%,98%)] sm:text-6xl">
             From mockup to a live website{" "}
             <span className="bg-gradient-to-r from-[hsl(45,100%,72%)] to-[hsl(45,54%,58%)] bg-clip-text text-transparent">
-              in 7 days
+              in as little as 4 days
             </span>
           </h1>
           <p className="animate-fade-in-up animation-delay-200 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-[hsla(0,0%,84%,0.75)]">
@@ -108,8 +108,8 @@ export default function ProcessPage() {
               <h2 className="mb-4 text-3xl font-bold text-[hsl(0,0%,98%)] sm:text-4xl">The journey at a glance</h2>
               <div className="mx-auto mb-4 h-1 w-16 rounded bg-gradient-to-r from-[hsl(45,100%,72%)] to-[hsl(45,54%,58%)]" />
               <p className="mx-auto max-w-2xl text-[hsla(0,0%,84%,0.7)]">
-                Two days to lock in your brand and design, three days to build, connect and optimize, then testing,
-                launch and a clean handover.
+                One day to lock in your brand, one day to design, then two days to build, connect, optimize, test and
+                launch, followed by a clean handover.
               </p>
             </div>
           </ScrollReveal>
@@ -172,7 +172,7 @@ export default function ProcessPage() {
           </div>
 
           <p className="mt-8 text-center text-xs text-[hsla(0,0%,84%,0.45)]">
-            Timeline shown for a standard business website. Larger builds, migrations and custom integrations take
+            Fast-track timeline for a standard business website. Larger builds, migrations and custom integrations take
             longer, and you get the exact schedule before we start.
           </p>
         </div>

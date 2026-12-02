@@ -51,14 +51,14 @@ export const phases: Phase[] = [
     id: 3,
     name: "Build",
     steps: "Steps 4 to 6",
-    days: "Days 3 to 5",
+    days: "Days 3 to 4",
     blurb: "The approved design becomes a real WordPress site, connected to your tools and optimized for search and AI.",
   },
   {
     id: 4,
     name: "Launch",
     steps: "Steps 7 to 9",
-    days: "Days 6 to 7",
+    days: "Day 4",
     blurb: "Test everything, switch the site live without downtime, and hand over the keys with clear guides.",
   },
 ];
@@ -143,7 +143,7 @@ export const steps: Step[] = [
   {
     n: 5,
     phase: 3,
-    day: "Day 4",
+    day: "Day 3",
     title: "Integrations",
     tagline: "Forms and CRM, connected",
     icon: FiLink,
@@ -162,7 +162,7 @@ export const steps: Step[] = [
   {
     n: 6,
     phase: 3,
-    day: "Day 5",
+    day: "Day 4",
     title: "AI and SEO optimization",
     tagline: "Ready for Google and AI search",
     icon: FiZap,
@@ -181,7 +181,7 @@ export const steps: Step[] = [
   {
     n: 7,
     phase: 4,
-    day: "Day 6",
+    day: "Day 4",
     title: "Review and QA",
     tagline: "Every page, every device",
     icon: FiCheckCircle,
@@ -198,7 +198,7 @@ export const steps: Step[] = [
   {
     n: 8,
     phase: 4,
-    day: "Day 7",
+    day: "Day 4",
     title: "Deployment",
     tagline: "Live, with zero downtime",
     icon: FiUploadCloud,
