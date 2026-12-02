@@ -83,6 +83,24 @@ const projects = [
     image: "/90dj.png",
     url: "https://www.90dayjapanese.com/",
   },
+  {
+    title: "The Quinn Group",
+    category: "WordPress / Real Estate",
+    description:
+      "Florida real estate site for Anne & Sean of The Quinn Group, migrated from Luxury Presence to WordPress with a custom Elementor theme, MLS home search, home-value tool, and 59 market guides moved with their original URLs and SEO.",
+    tags: ["WordPress", "Elementor", "Real Estate", "Migration"],
+    image: "/quinngroup.png",
+    url: "https://myfloridainsider.com/",
+  },
+  {
+    title: "Morse Dumpsters",
+    category: "WordPress / Local Business",
+    description:
+      "Roll-off dumpster rental website for Elmira, NY, with service-area pages, sizes and pricing, and a quick quote form built for local SEO and online bookings.",
+    tags: ["WordPress", "Elementor", "Local SEO", "Lead Generation"],
+    image: "/morsedumpsters.png",
+    url: "https://morsedumpsters.com/",
+  },
 ];
 
 export default function Portfolio() {

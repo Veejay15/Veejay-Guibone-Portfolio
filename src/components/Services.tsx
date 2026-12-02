@@ -8,9 +8,9 @@ import {
 
 const services = [
   {
-    title: "WordPress Page Building",
+    title: "Page Design & WordPress Building",
     description:
-      "Pixel-perfect WordPress pages that convert visitors into customers. I craft landing pages, service pages, and full site layouts using Elementor, Divi, or custom code tailored to your brand.",
+      "From design to launch. I design modern, conversion-focused page mockups in Figma or as live previews, then build them into pixel-perfect WordPress landing pages, service pages, and full sites using Elementor, Divi, or custom code.",
     icon: <FiLayout className="w-7 h-7" />,
     color: "from-blue-500/20 to-blue-600/5",
     glowColor: "group-hover:shadow-[0_0_30px_rgba(59,130,246,0.15)]",
