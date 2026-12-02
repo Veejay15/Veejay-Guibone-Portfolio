@@ -58,10 +58,10 @@ const projects = [
   },
   {
     title: "Wrist Aficionado",
-    category: "WordPress / E-Commerce",
+    category: "Shopify / E-Commerce",
     description:
-      "Luxury watch e-commerce platform showcasing rare collector timepieces. Features brand collections, find & sell services, and boutique locator.",
-    tags: ["WordPress", "E-Commerce", "Luxury", "WooCommerce"],
+      "Luxury watch e-commerce store on Shopify showcasing rare collector timepieces. Features brand collections, find & sell services, and boutique locator.",
+    tags: ["Shopify", "E-Commerce", "Luxury", "SEO"],
     image: "/wristaficionado.png",
     url: "https://wristaficionado.com/",
   },
@@ -101,6 +101,15 @@ const projects = [
     image: "/morsedumpsters.png",
     url: "https://morsedumpsters.com/",
   },
+  {
+    title: "Golden Electrical Services",
+    category: "WordPress / Local Business",
+    description:
+      "Licensed electrician website for Livermore and the Tri-Valley, CA, with service pages for panel upgrades, EV chargers, and emergency work, plus lead alerts that send every inquiry to a sheet, email, and SMS.",
+    tags: ["WordPress", "Elementor", "Local SEO", "Automation"],
+    image: "/goldenelectrical.png",
+    url: "https://goldenelectricalinc.com/",
+  },
 ];
 
 export default function Portfolio() {
@@ -113,7 +122,7 @@ export default function Portfolio() {
           </h2>
           <div className="w-16 h-1 bg-gradient-to-r from-[hsl(45,100%,72%)] to-[hsl(45,54%,58%)] rounded mx-auto mb-4" />
           <p className="text-[hsla(0,0%,84%,0.7)] max-w-2xl mx-auto">
-            WordPress websites I have built and managed for clients across different industries.
+            WordPress and Shopify websites I have built and managed for clients across different industries.
           </p>
         </div>
 
