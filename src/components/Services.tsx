@@ -1,9 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import ScrollReveal from "./ScrollReveal";
 // icons
 import {
-  FiLayout, FiTool, FiServer, FiCode, FiSearch, FiFileText, FiLink, FiCpu,
+  FiLayout, FiTool, FiServer, FiCode, FiSearch, FiFileText, FiLink, FiCpu, FiArrowRight,
 } from "react-icons/fi";
 
 const services = [
@@ -112,6 +113,16 @@ export default function Services() {
             </ScrollReveal>
           ))}
         </div>
+
+        <ScrollReveal className="mt-12 text-center">
+          <Link
+            href="/process"
+            className="group inline-flex items-center gap-3 rounded-full border border-[hsl(45,100%,72%)]/40 bg-[hsl(240,2%,13%)] px-6 py-3 text-sm font-semibold text-[hsl(0,0%,92%)] transition-all duration-300 hover:border-[hsl(45,100%,72%)] hover:text-[hsl(45,100%,72%)] hover:shadow-[var(--shadow-gold)]"
+          >
+            See how I take a WordPress site from mockup to live
+            <FiArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
+          </Link>
+        </ScrollReveal>
       </div>
     </section>
   );
