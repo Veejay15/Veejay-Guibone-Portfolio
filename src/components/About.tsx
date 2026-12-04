@@ -29,15 +29,22 @@ export default function About() {
               <p className="text-lg text-[hsl(0,0%,84%)] mb-6 leading-relaxed">
                 I&apos;m a skilled professional with over 10 years of experience
                 spanning contact centers, web development, SEO management, and
-                e-commerce support. I specialize in building and managing WordPress
+                AI automation. I specialize in building and managing WordPress
                 websites, leading SEO strategies as a project manager, and
-                providing reliable Shopify customer service.
+                designing AI-powered automations that take repetitive work off
+                a team&apos;s plate.
+              </p>
+              <p className="text-lg text-[hsl(0,0%,84%)] mb-6 leading-relaxed">
+                I build workflows in Make.com, Zapier, and n8n, connect CRMs and
+                business tools through APIs and webhooks, and create AI agents
+                that draft, sort, and report, with a person reviewing the work
+                that matters.
               </p>
               <p className="text-lg text-[hsl(0,0%,84%)] mb-6 leading-relaxed">
                 From my early career in BPO operations at Sutherland Global
                 Services to freelancing on platforms like Upwork, I&apos;ve
-                developed a versatile skill set that bridges technical development
-                with strategic digital marketing.
+                developed a versatile skill set that bridges technical development,
+                automation, and strategic digital marketing.
               </p>
               <p className="text-lg text-[hsl(0,0%,84%)] leading-relaxed">
                 I hold a Bachelor of Science in Information Technology from the
