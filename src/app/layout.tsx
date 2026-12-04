@@ -8,11 +8,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Veejay Guibone | WordPress Developer, SEO Project Manager & Shopify Support",
+  title: "Veejay Guibone | WordPress Developer, AI Automations Engineer & SEO Project Manager",
   description:
-    "Experienced WordPress developer, SEO project manager, and Shopify support specialist based in Davao City, Philippines. Building high-performing websites and driving organic growth.",
+    "WordPress developer, AI automations engineer, and SEO project manager based in Davao City, Philippines. Building high-performing websites, automating workflows, and driving organic growth.",
   keywords: [
     "WordPress Developer",
+    "AI Automations Engineer",
     "SEO Project Manager",
     "Shopify Support",
     "Web Developer",
@@ -20,9 +21,9 @@ export const metadata: Metadata = {
     "Freelancer",
   ],
   openGraph: {
-    title: "Veejay Guibone | WordPress Developer, SEO Project Manager & Shopify Support",
+    title: "Veejay Guibone | WordPress Developer, AI Automations Engineer & SEO Project Manager",
     description:
-      "Experienced WordPress developer, SEO project manager, and Shopify support specialist.",
+      "WordPress developer, AI automations engineer, and SEO project manager.",
     type: "website",
   },
 };

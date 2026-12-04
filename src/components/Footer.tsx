@@ -13,7 +13,7 @@ export default function Footer() {
               VG<span className="text-[hsl(45,100%,72%)]">.</span>
             </a>
             <p className="text-[hsla(0,0%,84%,0.5)] text-sm mt-1">
-              WordPress Developer | SEO Project Manager | Shopify Support
+              WordPress Developer | AI Automations Engineer | SEO Project Manager
             </p>
           </div>
 
