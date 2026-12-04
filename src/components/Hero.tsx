@@ -40,7 +40,7 @@ export default function Hero() {
               <p className="text-xl sm:text-2xl lg:text-[1.3rem] xl:text-[1.35rem] text-[hsl(0,0%,84%)]">
                 <span className="text-[hsl(45,100%,72%)] whitespace-nowrap">WordPress Developer</span>
                 {" | "}
-                <span className="text-[hsl(45,54%,58%)] whitespace-nowrap">AI Automations Engineer</span>
+                <span className="text-[hsl(45,100%,72%)] whitespace-nowrap">AI Automations Engineer</span>
                 {" | "}
                 <span className="text-[hsl(45,100%,72%)] whitespace-nowrap">SEO Project Manager</span>
               </p>
