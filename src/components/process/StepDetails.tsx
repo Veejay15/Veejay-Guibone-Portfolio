@@ -1,8 +1,11 @@
 import { FiCheck, FiPackage, FiStar } from "react-icons/fi";
 import ScrollReveal from "@/components/ScrollReveal";
-import { phases, steps } from "./processData";
+import { phases as webPhases, steps as webSteps } from "./processData";
+import { seoPhases, seoSteps } from "./seoData";
 
-export default function StepDetails() {
+export default function StepDetails({ track = "web" }: { track?: "web" | "seo" }) {
+  const phases = track === "seo" ? seoPhases : webPhases;
+  const steps = track === "seo" ? seoSteps : webSteps;
   return (
     <div className="relative">
       {/* Vertical spine */}
@@ -79,7 +82,7 @@ export default function StepDetails() {
                         {step.proof && (
                           <div className="rounded-xl border border-[hsl(0,0%,22%)] bg-[hsl(0,0%,7%)]/60 p-4">
                             <div className="mb-1.5 flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[hsla(0,0%,84%,0.55)]">
-                              <FiStar className="h-3.5 w-3.5 text-[hsl(45,100%,72%)]" /> From a real build
+                              <FiStar className="h-3.5 w-3.5 text-[hsl(45,100%,72%)]" /> {track === "seo" ? "From real client work" : "From a real build"}
                             </div>
                             <p className="text-sm italic leading-relaxed text-[hsla(0,0%,84%,0.75)]">{step.proof}</p>
                           </div>

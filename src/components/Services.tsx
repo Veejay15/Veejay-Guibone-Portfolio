@@ -114,12 +114,13 @@ export default function Services() {
           ))}
         </div>
 
-        <ScrollReveal className="mt-12 text-center">
-          <Link
-            href="/process"
-            className="group inline-flex items-center gap-3 rounded-full border border-[hsl(45,100%,72%)]/40 bg-[hsl(240,2%,13%)] px-6 py-3 text-sm font-semibold text-[hsl(0,0%,92%)] transition-all duration-300 hover:border-[hsl(45,100%,72%)] hover:text-[hsl(45,100%,72%)] hover:shadow-[var(--shadow-gold)]"
-          >
+        <ScrollReveal className="mt-12 flex flex-wrap justify-center gap-4 text-center">
+          <Link href="/process" className="group inline-flex items-center gap-3 rounded-full border border-[hsl(45,100%,72%)]/40 bg-[hsl(240,2%,13%)] px-6 py-3 text-sm font-semibold text-[hsl(0,0%,92%)] transition-all duration-300 hover:border-[hsl(45,100%,72%)] hover:text-[hsl(45,100%,72%)] hover:shadow-[var(--shadow-gold)]">
             See how I take a WordPress site from mockup to live
+            <FiArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
+          </Link>
+          <Link href="/seo-process" className="group inline-flex items-center gap-3 rounded-full border border-[hsl(45,100%,72%)]/40 bg-[hsl(240,2%,13%)] px-6 py-3 text-sm font-semibold text-[hsl(0,0%,92%)] transition-all duration-300 hover:border-[hsl(45,100%,72%)] hover:text-[hsl(45,100%,72%)] hover:shadow-[var(--shadow-gold)]">
+            See how I grow rankings, step by step
             <FiArrowRight className="transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
         </ScrollReveal>

@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import RoadmapMap from "@/components/process/RoadmapMap";
 import StepDetails from "@/components/process/StepDetails";
+import ProcessSwitcher from "@/components/process/ProcessSwitcher";
 import { phases, steps } from "@/components/process/processData";
 
 export const metadata: Metadata = {
@@ -56,6 +57,9 @@ export default function ProcessPage() {
         </div>
 
         <div className="relative mx-auto max-w-5xl px-4 text-center sm:px-6 lg:px-8">
+          <div className="animate-fade-in-up">
+            <ProcessSwitcher active="web" />
+          </div>
           <div className="animate-fade-in-up mb-6 inline-flex items-center gap-2 rounded-full border border-[hsl(45,100%,72%)]/40 bg-[hsl(240,2%,13%)]/80 px-4 py-1.5 text-xs font-bold uppercase tracking-[0.25em] text-[hsl(45,100%,72%)]">
             <span className="h-1.5 w-1.5 rounded-full bg-[hsl(45,100%,72%)] animate-pulse-glow" />
             WordPress project roadmap

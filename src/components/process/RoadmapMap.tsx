@@ -2,7 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import { FiFlag } from "react-icons/fi";
-import { steps } from "./processData";
+import { steps as webSteps } from "./processData";
+import { seoSteps } from "./seoData";
+
+export type Track = "web" | "seo";
 
 // Road geometry in SVG viewBox units (1000 x 760).
 const VB_W = 1000;
@@ -21,7 +24,8 @@ const NODES = [
   { x: 850, y: 650 },
 ];
 
-export default function RoadmapMap() {
+export default function RoadmapMap({ track = "web" }: { track?: Track }) {
+  const steps = track === "seo" ? seoSteps : webSteps;
   const wrapRef = useRef<HTMLDivElement>(null);
   const pathRef = useRef<SVGPathElement>(null);
   const [len, setLen] = useState(0);
