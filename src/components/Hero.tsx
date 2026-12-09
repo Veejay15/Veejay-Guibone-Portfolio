@@ -88,7 +88,7 @@ export default function Hero() {
               {/* Photo container */}
               <div className="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-2 border-[hsl(45,100%,72%)]/40">
                 <Image
-                  src="/veejay.png"
+                  src="/veejay-headshot.jpg"
                   alt="Veejay Guibone"
                   width={320}
                   height={320}
