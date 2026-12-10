@@ -62,7 +62,7 @@ const experiences = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 bg-[hsl(240,2%,12%)]">
+    <section id="experience" className="py-20 bg-[hsl(240,2%,12%)]/35">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="text-center mb-16">

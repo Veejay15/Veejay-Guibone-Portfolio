@@ -8,10 +8,13 @@ import Portfolio from "@/components/Portfolio";
 import AITools from "@/components/AITools";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import SiteGlobe from "@/components/SiteGlobe";
 
 export default function Home() {
   return (
-    <main className="min-h-screen">
+    <>
+    <SiteGlobe />
+    <main className="relative z-[1] min-h-screen">
       <Navbar />
       <Hero />
       <About />
@@ -23,5 +26,6 @@ export default function Home() {
       <Contact />
       <Footer />
     </main>
+    </>
   );
 }

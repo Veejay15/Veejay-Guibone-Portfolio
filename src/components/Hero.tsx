@@ -2,14 +2,13 @@
 
 import Image from "next/image";
 import { FiArrowDown } from "react-icons/fi";
-import HeroGlobe from "./HeroGlobe";
 import TypingRoles from "./TypingRoles";
 
 const ROLES = ["AI Automations Engineer", "WordPress Developer", "SEO Project Manager"];
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center bg-[hsl(0,0%,7%)] text-white overflow-hidden">
+    <section className="relative min-h-screen flex items-center text-white overflow-hidden">
       {/* Animated background particles */}
       <div className="absolute inset-0">
         {/* Large ambient glow */}
@@ -72,8 +71,6 @@ export default function Hero() {
           {/* Profile photo with animated background shape */}
           <div className="flex-shrink-0 animate-fade-in-up animation-delay-400">
             <div className="relative">
-              {/* Rotating network globe behind the photo */}
-              <HeroGlobe className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[440px] h-[440px] sm:w-[540px] sm:h-[540px] lg:w-[580px] lg:h-[580px]" />
 
               {/* Soft glow */}
               <div className="absolute -inset-6 bg-[radial-gradient(circle,hsla(45,100%,72%,0.12)_0%,transparent_70%)] rounded-full" style={{ animation: "pulse-glow 3s ease-in-out infinite" }} />
@@ -82,7 +79,7 @@ export default function Hero() {
               <div className="absolute -inset-1 bg-gradient-to-br from-[hsl(45,100%,72%)] via-[hsl(45,54%,58%)] to-[hsl(45,100%,72%)] rounded-full opacity-30 blur-[2px]" style={{ animation: "spin-slow 8s linear infinite" }} />
 
               {/* Photo container */}
-              <div className="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-2 border-[hsl(45,100%,72%)]/40">
+              <div id="hero-globe-anchor" className="relative w-60 h-60 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-2 border-[hsl(45,100%,72%)]/40">
                 <Image
                   src="/veejay-headshot.jpg"
                   alt="Veejay Guibone"

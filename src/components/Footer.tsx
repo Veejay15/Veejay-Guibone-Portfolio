@@ -5,7 +5,7 @@ import { FaLinkedinIn } from "react-icons/fa";
 
 export default function Footer() {
   return (
-    <footer className="bg-[hsl(0,0%,7%)] text-white py-12 border-t border-[hsl(0,0%,22%)]">
+    <footer className="bg-[hsl(0,0%,7%)]/50 text-white py-12 border-t border-[hsl(0,0%,22%)]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div>

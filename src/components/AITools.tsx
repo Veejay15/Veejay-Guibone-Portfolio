@@ -185,7 +185,7 @@ function ProjectCard({ project }: { project: Project; index: number }) {
 
 export default function AITools() {
   return (
-    <section id="projects" className="py-20 bg-[hsl(240,1%,17%)]">
+    <section id="projects" className="py-20 bg-[hsl(240,1%,17%)]/35">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-6">
           <div className="inline-flex items-center gap-2 bg-[hsl(45,100%,72%)]/10 text-[hsl(45,100%,72%)] px-4 py-1.5 rounded-full text-sm font-medium mb-4 border border-[hsl(45,100%,72%)]/20">

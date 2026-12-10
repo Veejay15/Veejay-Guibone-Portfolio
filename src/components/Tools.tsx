@@ -30,7 +30,7 @@ const tools = [
 
 export default function Tools() {
   return (
-    <section className="py-20 bg-[hsl(240,1%,17%)]">
+    <section className="py-20 bg-[hsl(240,1%,17%)]/35">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal>
           <div className="text-center mb-16">
