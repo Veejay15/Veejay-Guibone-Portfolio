@@ -25,6 +25,9 @@ const experiences = [
       "Connected client tools and CRMs through REST APIs, webhooks, and JSON data.",
       "Automated WordPress site tasks, including form-to-CRM lead routing, backups, and plugin update checks.",
       "Built automated reports in Google Sheets that pulled store and campaign data for clients.",
+      "Set up Shopify order, inventory, and customer notification workflows that cut manual store work.",
+      "Used ChatGPT and the OpenAI API to draft product descriptions, content, and support replies, with a person reviewing before publishing.",
+      "Created email and CRM automations for lead follow-ups, tagging, and nurturing sequences.",
     ],
   },
   {
