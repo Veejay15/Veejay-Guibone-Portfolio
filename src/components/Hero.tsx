@@ -2,6 +2,10 @@
 
 import Image from "next/image";
 import { FiArrowDown } from "react-icons/fi";
+import HeroGlobe from "./HeroGlobe";
+import TypingRoles from "./TypingRoles";
+
+const ROLES = ["AI Automations Engineer", "WordPress Developer", "SEO Project Manager"];
 
 export default function Hero() {
   return (
@@ -36,13 +40,12 @@ export default function Hero() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 text-[hsl(0,0%,98%)] animate-fade-in-up animation-delay-200 leading-tight">
               Veejay Guibone
             </h1>
-            <div className="overflow-hidden mb-4 animate-fade-in-up animation-delay-400">
-              <p className="text-xl sm:text-2xl lg:text-[1.3rem] xl:text-[1.35rem] text-[hsl(0,0%,84%)]">
-                <span className="text-[hsl(45,100%,72%)] whitespace-nowrap">WordPress Developer</span>
-                {" | "}
-                <span className="text-[hsl(45,100%,72%)] whitespace-nowrap">AI Automations Engineer</span>
-                {" | "}
-                <span className="text-[hsl(45,100%,72%)] whitespace-nowrap">SEO Project Manager</span>
+            <div className="mb-5 min-h-[2.2rem] animate-fade-in-up animation-delay-400">
+              <p className="text-xl sm:text-2xl">
+                <span className="sr-only">WordPress Developer | AI Automations Engineer | SEO Project Manager</span>
+                <span aria-hidden="true">
+                  <TypingRoles roles={ROLES} />
+                </span>
               </p>
             </div>
             <p className="text-lg text-[hsla(0,0%,84%,0.7)] mb-10 max-w-xl animate-fade-in-up animation-delay-600 mx-auto lg:mx-0">
@@ -69,18 +72,11 @@ export default function Hero() {
           {/* Profile photo with animated background shape */}
           <div className="flex-shrink-0 animate-fade-in-up animation-delay-400">
             <div className="relative">
-              {/* Outer orbiting ring */}
-              <div className="absolute -inset-8 rounded-full border border-[hsl(45,100%,72%)]/10" style={{ animation: "spin-slow 20s linear infinite" }} >
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2.5 h-2.5 bg-[hsl(45,100%,72%)] rounded-full opacity-60 shadow-[0_0_10px_hsl(45,100%,72%)]" />
-              </div>
+              {/* Rotating network globe behind the photo */}
+              <HeroGlobe className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[440px] h-[440px] sm:w-[540px] sm:h-[540px] lg:w-[580px] lg:h-[580px]" />
 
-              {/* Second orbiting ring */}
-              <div className="absolute -inset-14 rounded-full border border-[hsl(45,54%,58%)]/5" style={{ animation: "spin-slow 30s linear infinite reverse" }}>
-                <div className="absolute bottom-0 right-0 w-2 h-2 bg-[hsl(45,54%,58%)] rounded-full opacity-40 shadow-[0_0_8px_hsl(45,54%,58%)]" />
-              </div>
-
-              {/* Background shape */}
-              <div className="absolute -inset-4 bg-gradient-to-br from-[hsl(45,100%,72%)]/15 via-[hsl(45,100%,72%)]/5 to-transparent rounded-full blur-sm" style={{ animation: "pulse-glow 3s ease-in-out infinite" }} />
+              {/* Soft glow */}
+              <div className="absolute -inset-6 bg-[radial-gradient(circle,hsla(45,100%,72%,0.12)_0%,transparent_70%)] rounded-full" style={{ animation: "pulse-glow 3s ease-in-out infinite" }} />
 
               {/* Inner glow ring */}
               <div className="absolute -inset-1 bg-gradient-to-br from-[hsl(45,100%,72%)] via-[hsl(45,54%,58%)] to-[hsl(45,100%,72%)] rounded-full opacity-30 blur-[2px]" style={{ animation: "spin-slow 8s linear infinite" }} />
