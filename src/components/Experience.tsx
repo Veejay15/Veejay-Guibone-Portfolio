@@ -18,13 +18,13 @@ const experiences = [
   },
   {
     company: "Upwork (Freelance)",
-    role: "WordPress Developer",
+    role: "AI Automations Engineer | WordPress Developer",
     period: "Aug 2022 - Nov 2024",
     description: [
-      "Provided Shopify customer service and store management.",
-      "Performed SEO audits and optimization for client websites.",
-      "Managed Amazon PPC ad campaigns.",
-      "Handled general virtual assistant tasks and WordPress maintenance.",
+      "Automated reporting and store management tasks for e-commerce clients with Make.com, Zapier, and n8n.",
+      "Connected client tools and CRMs through REST APIs, webhooks, and JSON data.",
+      "Delivered WordPress builds, technical SEO audits, and ongoing maintenance.",
+      "Managed Shopify stores and Amazon PPC ad campaigns.",
     ],
   },
   {
