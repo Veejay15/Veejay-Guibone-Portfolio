@@ -23,8 +23,8 @@ const experiences = [
     description: [
       "Automated reporting and store management tasks for e-commerce clients with Make.com, Zapier, and n8n.",
       "Connected client tools and CRMs through REST APIs, webhooks, and JSON data.",
-      "Delivered WordPress builds, technical SEO audits, and ongoing maintenance.",
-      "Managed Shopify stores and Amazon PPC ad campaigns.",
+      "Automated WordPress site tasks, including form-to-CRM lead routing, backups, and plugin update checks.",
+      "Built automated reports in Google Sheets that pulled store and campaign data for clients.",
     ],
   },
   {
